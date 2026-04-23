@@ -16,7 +16,7 @@ def detect_packet(data):
         return "safe"
     
     # Check for malicious patterns
-    dangerous_patterns = ["malware", "virus", "exploit", "attack"]
+    dangerous_patterns = ["malware", "virus", "exploit", "attack", "ransomware", "trojan"]
     
     data_lower = data.lower()
     for pattern in dangerous_patterns:
